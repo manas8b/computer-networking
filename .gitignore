@@ -1,0 +1,7 @@
+/.netlify/
+/dist/
+/tmp/
+__pycache__/
+*.log
+.env
+.env.*
